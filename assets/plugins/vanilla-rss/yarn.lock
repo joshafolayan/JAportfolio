@@ -2432,9 +2432,9 @@ teeny-request@^3.11.3:
     uuid "^3.3.2"
 
 terser@^4.1.0:
-  version "4.3.5"
-  resolved "https://registry.yarnpkg.com/terser/-/terser-4.3.5.tgz#0e2b75173037e5aad827bd45c3bfe673eb7104b1"
-  integrity sha512-kWIfcqVIuiCnYpubW3Xx3hY9Gjd9XoQZKDcpTFx4aUDjWK2Oev1/RiskbTcJ9oANZmRdtSfGy/aeDYk+xA3I6A==
+  version "4.8.2"
+  resolved "https://registry.yarnpkg.com/terser/-/terser-4.8.2.tgz#eb63d993333665d61184c285b792e8beb9df5cae"
+  integrity sha512-NkZpvrU8jdSI9KDqpiVyXT+pa2/SLDKnQ1/G2/2ukjT1sFfNvOAc8Nm0ftQUrvBs0miGLVIA9lW00f9Ld5IDFA==
   dependencies:
     commander "^2.20.0"
     source-map "~0.6.1"
